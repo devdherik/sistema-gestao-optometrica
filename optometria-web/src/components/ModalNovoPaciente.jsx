@@ -112,12 +112,11 @@ function ModalNovoPaciente({ aberto, onFechar, onPacienteSalvo, pacienteParaEdit
         limparFormulario();
       }, 700);
     } catch (err) {
+      setSalvando(false);
       setAviso({
         tipo: 'erro',
         texto: err.message || 'Erro ao salvar paciente. Verifique se o backend está em execução.',
       });
-    } finally {
-      setSalvando(false);
     }
   };
 
