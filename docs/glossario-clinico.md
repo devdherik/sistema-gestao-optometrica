@@ -30,7 +30,7 @@ Os valores são registrados como texto (ex: "20/20", "20/40") porque seguem nota
 - **Queixa Principal** — O motivo que levou o paciente à consulta, descrito nas palavras dele (ex: "dor de cabeça ao ler", "visão embaçada de longe").
 - **Sem Necessidade de Nova Correção** — Quando marcado, indica que o exame concluiu que o paciente não precisa trocar ou iniciar o uso de óculos/lentes.
 - **Data Sugerida de Retorno** — Data recomendada para a próxima consulta de acompanhamento.
-- **Lentes** — Tipos de lente recomendados para o paciente (ex: "monofocal", "multifocal", "bifocal").
+- **Lentes** — Tipos de lente recomendados para o paciente (ex: "visão simples", "multifocal", "bifocal").
 - **Tratamentos** — Tratamentos aplicados à lente (ex: "antirreflexo", "fotocromático", "filtro de luz azul").
 
 ## Ótica de Origem
