@@ -176,10 +176,13 @@ function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocar
       return isNaN(num) ? null : num;
     };
 
+    const agora = new Date();
+    const horaLocal = `${String(agora.getHours()).padStart(2, '0')}:${String(agora.getMinutes()).padStart(2, '0')}:${String(agora.getSeconds()).padStart(2, '0')}`;
+
     const payload = {
       pacienteId: paciente.id,
       opticaOrigemId: opticaOrigemId ? parseInt(opticaOrigemId, 10) : null,
-      dataAtendimento: dataAtendimento ? `${dataAtendimento}T10:00:00` : new Date().toISOString(),
+     dataAtendimento: `${dataAtendimento}T${horaLocal}`,
       queixaPrincipal: queixaPrincipal.trim() || null,
       distanciaPupilar: parseDecimal(distanciaPupilar),
       semNecessidadeNovaCorrecao: semNecessidadeNovaCorrecao,

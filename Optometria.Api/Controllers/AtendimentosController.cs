@@ -169,6 +169,7 @@ public class AtendimentosController : ControllerBase
             .Include(a => a.OpticaOrigem)
             .Where(a => a.PacienteId == pacienteId)
             .OrderByDescending(a => a.DataAtendimento)
+            .ThenByDescending(a => a.Id)
             .Select(a => new AtendimentoDto
             {
                 Id = a.Id,

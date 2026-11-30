@@ -72,6 +72,7 @@ function ModalOpticas({ aberto, onFechar }) {
 
     function iniciarEdicao(optica) {
         setIdEditando(optica.id);
+        setConfirmandoExclusao(false);
         setForm({
             nome: optica.nome || '',
             contato: optica.contato || '',
