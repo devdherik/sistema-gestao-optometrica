@@ -33,6 +33,13 @@ const OPCOES_TRATAMENTOS = [
   'Proteção UV'
 ];
 
+const formatarDataLocal = (data = new Date()) => {
+  const ano = data.getFullYear();
+  const mes = String(data.getMonth() + 1).padStart(2, '0');
+  const dia = String(data.getDate()).padStart(2, '0');
+  return `${ano}-${mes}-${dia}`;
+};
+
 function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocarPaciente }) {
   // Lista de Óticas vindas da API
   const [opticas, setOpticas] = useState([]);
@@ -40,7 +47,7 @@ function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocar
 
   // Estados do Atendimento (Bloco Esquerdo: Origem e Data)
   const [dataAtendimento, setDataAtendimento] = useState(() => {
-    return new Date().toISOString().split('T')[0];
+    return formatarDataLocal();
   });
   const [opticaOrigemId, setOpticaOrigemId] = useState('');
 
@@ -81,7 +88,7 @@ function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocar
   const [dataSugeridaRetorno, setDataSugeridaRetorno] = useState(() => {
     const d = new Date();
     d.setFullYear(d.getFullYear() + 1);
-    return d.toISOString().split('T')[0];
+    return formatarDataLocal(d);
   });
 
   const [observacoesAtendimento, setObservacoesAtendimento] = useState('');
@@ -101,7 +108,7 @@ function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocar
       try {
         const d = new Date(novaData + 'T12:00:00');
         d.setFullYear(d.getFullYear() + 1);
-        setDataSugeridaRetorno(d.toISOString().split('T')[0]);
+        setDataSugeridaRetorno(formatarDataLocal(d));
       } catch {
         // mantém a data que estiver
       }

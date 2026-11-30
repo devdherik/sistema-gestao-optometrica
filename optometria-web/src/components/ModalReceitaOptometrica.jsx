@@ -501,7 +501,7 @@ function ModalReceitaOptometrica({ aberto, onFechar, atendimento, paciente }) {
           {/* Rodapé com Assinatura */}
           <div className="receita-rodape-assinatura">
             <div className="receita-data-emissao">
-              <span>Emitido em: {formatarData(new Date().toISOString())}</span>
+              <span>Emitido em: {new Date().toLocaleDateString('pt-BR')}</span>
             </div>
             <div className="receita-bloco-carimbo">
               <div className="receita-linha-assinatura" />
