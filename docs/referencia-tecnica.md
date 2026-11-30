@@ -147,7 +147,7 @@ O backend está organizado em pastas por responsabilidade dentro do projeto `Opt
   * `AtendimentosController`: Registro de consultas clínicas e consulta de histórico por paciente.
   * `DashboardController` (`GET /api/dashboard`): Agrega contadores consolidados (total de pacientes, total de óticas, consultas do mês e consultas do dia) e os 5 atendimentos mais recentes. *(Nota: a exibição de lista de próximos retornos clínicos sugeridos foi descontinuada do dashboard para manter o painel inicial objetivo e focado em métricas operacionais e atendimentos recentes).*
   * *Validação de Integridade:* Tanto em `OpticasController.Excluir(id)` quanto em `PacientesController.Excluir(id)`, o sistema verifica preventivamente se existem atendimentos vinculados antes de remover a entidade (`AnyAsync`); havendo registros associados, a exclusão é rejeitada com status `400 BadRequest` e mensagem amigável, garantindo a integridade dos dados históricos.
-* **`Data/`:** Contém o `OptometriaDbContext`, que herda do Entity Framework Core e mapeia os `DbSet<>` das entidades, configurando relacionamentos e restrições.
+* **`data/`:** Contém o `OptometriaDbContext`, que herda do Entity Framework Core e mapeia os `DbSet<>` das entidades, configurando relacionamentos e restrições.
 * **`Migrations/`:** Histórico de versionamento do esquema do banco de dados gerado pela ferramenta `dotnet-ef`.
 
 ---
