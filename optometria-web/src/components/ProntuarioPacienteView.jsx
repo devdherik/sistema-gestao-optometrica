@@ -527,8 +527,22 @@ function ProntuarioPacienteView({
                             {atendimento.distanciaPupilar && (
                               <span>DP total: <strong>{atendimento.distanciaPupilar} mm</strong></span>
                             )}
-                            {atendimento.olhoDireito?.avLonge && (
-                              <span>AV: <strong>{atendimento.olhoDireito.avLonge} longe</strong> • <strong>{atendimento.olhoDireito.avPerto || 'J1'} perto</strong></span>
+                            {(atendimento.olhoDireito?.avLonge || atendimento.olhoDireito?.avPerto) && (
+                              <span>
+                                AV OD:{' '}
+                                {atendimento.olhoDireito?.avLonge && <strong>{atendimento.olhoDireito.avLonge} longe</strong>}
+                                {atendimento.olhoDireito?.avLonge && atendimento.olhoDireito?.avPerto && ' • '}
+                                {atendimento.olhoDireito?.avPerto && <strong>{atendimento.olhoDireito.avPerto} perto</strong>}
+                              </span>
+                            )}
+
+                            {(atendimento.olhoEsquerdo?.avLonge || atendimento.olhoEsquerdo?.avPerto) && (
+                              <span>
+                                AV OE:{' '}
+                                {atendimento.olhoEsquerdo?.avLonge && <strong>{atendimento.olhoEsquerdo.avLonge} longe</strong>}
+                                {atendimento.olhoEsquerdo?.avLonge && atendimento.olhoEsquerdo?.avPerto && ' • '}
+                                {atendimento.olhoEsquerdo?.avPerto && <strong>{atendimento.olhoEsquerdo.avPerto} perto</strong>}
+                              </span>
                             )}
                           </div>
                         </div>

@@ -52,8 +52,8 @@ function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocar
     esferico: '',
     cilindrico: '',
     eixo: '',
-    avLonge: '20/20',
-    avPerto: 'J1',
+    avLonge: '',
+    avPerto: '',
     dnp: '',
     adicao: ''
   });
@@ -63,8 +63,8 @@ function FichaAtendimentoView({ paciente, onVoltar, onAtendimentoSalvo, onTrocar
     esferico: '',
     cilindrico: '',
     eixo: '',
-    avLonge: '20/20',
-    avPerto: 'J1',
+    avLonge: '',
+    avPerto: '',
     dnp: '',
     adicao: ''
   });
