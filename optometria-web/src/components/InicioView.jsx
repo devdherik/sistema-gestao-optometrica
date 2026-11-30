@@ -76,7 +76,7 @@ function InicioView({
             Bem-vindo(a) ao sistema
           </h1>
           <p className="inicio-subtitulo">
-            Acompanhe o movimento geral do consultório e os próximos retornos clínicos.
+            Acompanhe o movimento geral do consultório.
           </p>
         </div>
 
