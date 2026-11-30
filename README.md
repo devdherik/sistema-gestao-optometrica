@@ -58,7 +58,11 @@ A documentação detalhada do sistema está centralizada na pasta [`docs/`](docs
 .
 ├── docs/                   # Documentação do projeto (requisitos, arquitetura, glossário)
 ├── Optometria.Api/          # API ASP.NET Core (.NET 10)
-│   ├── Controllers/        # Endpoints de pacientes, óticas e atendimentos
+│   ├── Controllers/        # Endpoints de pacientes, óticas, atendimentos e dashboard
+│   │   ├── AtendimentosController.cs
+│   │   ├── DashboardController.cs
+│   │   ├── OpticasController.cs
+│   │   └── PacientesController.cs
 │   ├── DTOs/               # Dados de entrada e saída da API
 │   ├── Models/             # Entidades do sistema
 │   ├── data/               # Contexto do Entity Framework Core
