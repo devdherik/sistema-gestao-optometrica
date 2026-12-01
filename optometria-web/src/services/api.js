@@ -1,5 +1,5 @@
 // URL base da API .NET
-const API_URL = 'http://localhost:5145/api';
+const API_URL = import.meta.env.VITE_API_URL || '/api';
 
 async function handleResponse(response) {
   if (!response.ok) {
