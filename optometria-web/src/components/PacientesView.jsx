@@ -86,17 +86,6 @@ function PacientesView({
   const pacientesFiltrados = React.useMemo(() => {
     let resultado = [...pacientes];
 
-    // Se o backend filtrou por nome, ainda podemos filtrar por telefone localmente se digitado
-    if (busca.trim()) {
-      const termo = busca.trim().toLowerCase();
-      resultado = resultado.filter((p) => {
-        const nome = (p.nomeCompleto || '').toLowerCase();
-        const tel = (p.telefone || '').replace(/\D/g, '');
-        const termoNumerico = termo.replace(/\D/g, '');
-        return nome.includes(termo) || (termoNumerico && tel.includes(termoNumerico));
-      });
-    }
-
     // Ordenação
     resultado.sort((a, b) => {
       if (ordenacao === 'nome-asc') {
@@ -112,7 +101,7 @@ function PacientesView({
     });
 
     return resultado;
-  }, [pacientes, busca, ordenacao]);
+  }, [pacientes, ordenacao]);
 
   // Cálculos de paginação
   const totalRegistros = pacientesFiltrados.length;
