@@ -4,7 +4,6 @@ import react from "react";
 import { 
   ScanEye, 
   Store, 
-  ChevronDown, 
   LayoutGrid, 
   Users, 
   ClipboardList,
@@ -51,21 +50,10 @@ function Navbar({ abaAtiva = 'inicio', onTrocarAba, onAbrirModalOpticas }) {
             type="button" 
             className="btn-opticas"
             onClick={onAbrirModalOpticas}
-          >
+            >
             <Store size={18} />
             <span>Óticas Parceiras</span>
           </button>
-          {/* Divisória Vertical */}
-          <div className="divider-vertical" />
-          {/* Perfil do Usuário */}
-          <div className="user-profile">
-            <div className="avatar">PL</div>
-            <div className="user-info">
-              <span className="user-name">Prazeres Lima</span>
-              <span className="user-role">Optometrista</span>
-            </div>
-            <ChevronDown size={16} className="chevron-icon" />
-          </div>
         </div>
       </div>
       {/* 2. FAIXA INFERIOR (BRANCA COM ABAS E DATA) */}

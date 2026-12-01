@@ -506,7 +506,6 @@ function ModalReceitaOptometrica({ aberto, onFechar, atendimento, paciente }) {
             <div className="receita-bloco-carimbo">
               <div className="receita-linha-assinatura" />
               <p className="receita-nome-profissional">Optometrista Responsável</p>
-              <p className="receita-registro-profissional">CBO 3223-05</p>
             </div>
           </div>
 
