@@ -114,4 +114,4 @@ npm install
 npm run dev -- --port 5173 --strictPort
 ```
 
-Acesse http://localhost:5173. Os serviços em `src/services/api.js` apontam para `http://localhost:5145/api`, e a API permite requisições da origem `http://localhost:5173` via CORS; por isso, mantenha essas portas durante a execução local.
+Acesse http://localhost:5173. Em desenvolvimento local, o arquivo `optometria-web/.env.development` define `VITE_API_URL=http://localhost:5145/api`, e a API permite requisições da origem `http://localhost:5173` via CORS. Em produção (build), caso `VITE_API_URL` não seja informada, os serviços em `src/services/api.js` utilizam `/api` como caminho relativo padrão.

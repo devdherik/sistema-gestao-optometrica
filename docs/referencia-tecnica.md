@@ -211,7 +211,7 @@ A aplicação React em `optometria-web/` adota componentes modulares com estiliz
 
 A comunicação do frontend React com a API é centralizada no módulo de serviço [optometria-web/src/services/api.js](file:///c:/Users/71588959473/Documents/GitHub/sistema-gestao-optometrica/optometria-web/src/services/api.js):
 
-* **URL Base:** `http://localhost:5145/api`.
+* **URL Base:** Configurada via variável de ambiente `VITE_API_URL` com fallback para `/api` (`import.meta.env.VITE_API_URL || '/api'`). Em desenvolvimento local, o arquivo `optometria-web/.env.development` define `http://localhost:5145/api`; em produção, o caminho relativo `/api` permite integração direta sob o mesmo domínio/proxy reverso.
 * **Políticas de CORS:** Configurada no `Program.cs` do backend para aceitar requisições de `http://localhost:5173`.
 * **Tratamento de Erros:** A função auxiliar `handleResponse` intercepta retornos diferentes de sucesso (`2xx`), captura mensagens amigáveis enviadas pela API no formato `{ mensagem: "..." }` e propaga erros tratáveis pela interface.
 
