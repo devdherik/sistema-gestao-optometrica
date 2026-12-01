@@ -15,6 +15,7 @@ function ModalNovoPaciente({ aberto, onFechar, onPacienteSalvo, pacienteParaEdit
   // Quando o modal abre ou muda o paciente selecionado para edição
   useEffect(() => {
     if (aberto) {
+      setSalvando(false);
       setAviso(null);
       if (pacienteParaEditar) {
         setNomeCompleto(pacienteParaEditar.nomeCompleto || '');
@@ -108,6 +109,7 @@ function ModalNovoPaciente({ aberto, onFechar, onPacienteSalvo, pacienteParaEdit
       }
 
       setTimeout(() => {
+        setSalvando(false);
         onFechar();
         limparFormulario();
       }, 700);

@@ -18,7 +18,8 @@ import './InicioView.css';
 function InicioView({ 
   onNovoAtendimento, 
   onCadastrarPaciente, 
-  onVerProntuarioPorId 
+  onVerProntuarioPorId,
+  recarregarGatilho = 0
 }) {
   const [dados, setDados] = useState(null);
   const [carregando, setCarregando] = useState(true);
@@ -40,7 +41,7 @@ function InicioView({
 
   useEffect(() => {
     carregarDashboard();
-  }, []);
+  }, [recarregarGatilho]);
 
   // Formatação de data padrão BR (DD/MM/AAAA)
   const formatarData = (dataStr) => {

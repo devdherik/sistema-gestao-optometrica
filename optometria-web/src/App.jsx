@@ -137,6 +137,7 @@ function App() {
               setPacienteSelecionadoProntuario(paciente);
               setAbaAtiva('pacientes');
             }}
+            recarregarGatilho={recarregarPacientesGatilho}
           />
         )}
 
