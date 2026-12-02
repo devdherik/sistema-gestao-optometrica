@@ -8,7 +8,6 @@
   width: 100vw;
   height: 100vh;
   background-color: rgba(15, 23, 42, 0.45); /* Escurecido suave */
-  backdrop-filter: blur(4px); /* Desfoque de fundo */
   display: flex;
   align-items: center;
   justify-content: center;
