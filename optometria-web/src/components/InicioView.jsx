@@ -74,7 +74,7 @@ function InicioView({
       <section className="inicio-header-card">
         <div className="inicio-header-info">
           <h1 className="inicio-titulo">
-            Bem-vindo(a) ao sistema
+            Bem-vindo(a) ao sistema!
           </h1>
           <p className="inicio-subtitulo">
             Acompanhe o movimento geral do consultório.
