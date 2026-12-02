@@ -162,7 +162,7 @@ A aplicação React em `optometria-web/` adota componentes modulares com estiliz
   * Faixa inferior: abas de navegação principal (*Início*, *Pacientes*, *Atendimentos*) e exibição dinâmica da data atual formatada por extenso no padrão brasileiro (`Intl.DateTimeFormat`).
 * **[`src/components/InicioView.jsx`](file:///c:/Users/71588959473/Documents/GitHub/sistema-gestao-optometrica/optometria-web/src/components/InicioView.jsx):**
   * Painel inicial (Dashboard) consumindo `dashboardService.obterResumo()`.
-  * **Métricas em tempo real:** 4 cartões com indicadores de total de pacientes, atendimentos no mês, atendimentos no dia e total de óticas parceiras.
+  * **Indicadores do painel:** 4 cartões exibem o total de pacientes, atendimentos no mês, atendimentos no dia e total de óticas parceiras. O componente consulta a API ao abrir o painel e sempre que muda o gatilho de recarga.
   * **Atalhos rápidos:** Botões de ação para abrir diretamente o fluxo de nova consulta e cadastro de novo paciente.
   * **Painel de Atendimentos Recentes:** Exibição dos últimos atendimentos realizados com dados do paciente, ótica de origem e atalho "Ver" para navegação direta ao prontuário. *(O painel de próximos retornos clínicos sugeridos foi descontinuado)*.
 * **[`src/components/ModalOpticas.jsx`](file:///c:/Users/71588959473/Documents/GitHub/sistema-gestao-optometrica/optometria-web/src/components/ModalOpticas.jsx):**
@@ -177,7 +177,7 @@ A aplicação React em `optometria-web/` adota componentes modulares com estiliz
   * Feedback contextual de erro ou sucesso e integração com gatilho de recarga no componente pai (`onPacienteSalvo`).
 * **[`src/components/PacientesView.jsx`](file:///c:/Users/71588959473/Documents/GitHub/sistema-gestao-optometrica/optometria-web/src/components/PacientesView.jsx):**
   * Visão principal da aba de Pacientes, exibindo a tabela com todos os registros ativos.
-  * **Filtros e Controles:** Barra de busca mista (consulta via backend por nome e refinamento instantâneo por telefone), seletor de ordenação (*Nome A-Z*, *Nome Z-A*, *Mais recentes*) e paginação cliente com 10 registros por página.
+  * **Filtros e Controles:** A API filtra os pacientes por nome ou telefone. A interface usa os resultados retornados e oferece ordenação (*Nome A-Z*, *Nome Z-A*, *Mais recentes*) e paginação com 10 registros por página.
   * Transição de visão: ação "Ver prontuário" que passa o registro selecionado para exibição detalhada.
 * **[`src/components/ProntuarioPacienteView.jsx`](file:///c:/Users/71588959473/Documents/GitHub/sistema-gestao-optometrica/optometria-web/src/components/ProntuarioPacienteView.jsx):**
   * Visão individual do prontuário com layout em duas colunas:

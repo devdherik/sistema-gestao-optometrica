@@ -44,7 +44,7 @@ Para manter o foco na rotina essencial do consultório, os seguintes módulos n�
 
 ### 3.1 Módulo Pacientes e Prontuário
 > *Nota de Interface (UX):* O módulo é estruturado em duas visões integradas na aba "Pacientes":
-> 1. **Listagem e Busca (`PacientesView`):** Exibição em tabela com paginação (10 registros por página), ordenação flexível (Nome A-Z, Nome Z-A, Mais recentes) e busca que pesquisa tanto por nome (via backend) quanto por telefone/contato (refinamento instantâneo).
+> 1. **Listagem e Busca (`PacientesView`):** Exibição em tabela com paginação (10 registros por página), ordenação flexível (Nome A-Z, Nome Z-A, Mais recentes) e busca por nome ou telefone processada pela API.
 > 2. **Perfil e Prontuário (`ProntuarioPacienteView`):** Ao selecionar "Ver prontuário", o sistema abre uma visão individual com código padronizado (`PAC-XXXXX`), avatar com iniciais, ficha cadastral completa, cálculo dinâmico de idade a partir da data de nascimento, indicador do total de consultas e atalho direto para iniciar novo atendimento.
 
 * **RF-01:** Cadastrar paciente com nome completo, data de nascimento, telefone/WhatsApp e observações cadastrais (via modal com máscara interativa para telefone `(00) 00000-0000` e validações de campos obrigatórios).
