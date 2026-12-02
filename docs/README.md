@@ -1,6 +1,6 @@
 # Documentação do Projeto
 
-a Guia e índice geral dos documentos de especificação, regras de negócio e arquitetura técnica do **Sistema de Gestão Optométrica**.
+Guia e índice geral dos documentos de especificação, regras de negócio e arquitetura técnica do **Sistema de Gestão Optométrica**.
 
 > **Status do Projeto:**  **MVP Finalizado (v1.0)** — Todos os 19 requisitos funcionais implementados.
 
