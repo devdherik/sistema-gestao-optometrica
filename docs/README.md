@@ -23,4 +23,5 @@ Guia e índice geral dos documentos de especificação, regras de negócio e arq
 | [requisitos-v1.md](requisitos-v1.md) | **O que o sistema faz?** | Escopo do MVP, regras de negócio (RN-01 a RN-09), requisitos funcionais (RF-01 a RF-19) e estrutura de dados. |
 | [referencia-tecnica.md](referencia-tecnica.md) | **Como o sistema é construído?** | Arquitetura geral, diagrama ER, padrão de camadas .NET, catálogo de componentes React e mecanismo de impressão isolada. |
 | [glossario-clinico.md](glossario-clinico.md) | **O que significam os termos?** | Conceitos de optometria (esférico, cilíndrico, eixo, adição, DNP, etc.) explicados em linguagem simples e acessível. |
+| [proxima-versao.md](proxima-versao.md) | **O que queremos incluir na próxima versão?** | Mudanças acordadas e decisões em aberto. |
 
